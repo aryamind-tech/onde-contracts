@@ -20,11 +20,11 @@
 
     <dependencies>
         <dependency>
-            <groupId>io.onde</groupId>
+            <groupId>ma.aryamind.onde</groupId>
             <artifactId>onde-protocol</artifactId>
         </dependency>
         <dependency>
-            <groupId>io.onde</groupId>
+            <groupId>ma.aryamind.onde</groupId>
             <artifactId>onde-verify</artifactId>
         </dependency>
     </dependencies>

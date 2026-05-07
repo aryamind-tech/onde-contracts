@@ -86,12 +86,12 @@
     <dependencyManagement>
         <dependencies>
             <dependency>
-                <groupId>io.onde</groupId>
+                <groupId>ma.aryamind.onde</groupId>
                 <artifactId>onde-protocol</artifactId>
                 <version>${onde-protocol.version}</version>
             </dependency>
             <dependency>
-                <groupId>io.onde</groupId>
+                <groupId>ma.aryamind.onde</groupId>
                 <artifactId>onde-verify</artifactId>
                 <version>${onde-verify.version}</version>
             </dependency>
