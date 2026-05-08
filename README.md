@@ -5,20 +5,18 @@ execution proofs, no blockchain required.
 
 ## Status
 
-v1 launch (week 6 work). Commercial — BUSL 1.1 licensed.
-
-(Note: per the strategic review, Onde Contracts may move to post-v1 in
-favour of Onde Witness as the v1 commercial entry. Confirm scheduling
-before week 6 starts.)
-
-Bootstrap placeholder; real implementation lands later. Audit
-D1-CRIT-2 / Remediation 3 v3.
+Post-MVP placeholder repository. Verifiable-execution design is sketched
+in spec v3.0 §13.2; first paying customer driving this use case will
+fund the implementation. Bootstrap placeholder originally delivered per
+audit D1-CRIT-2 / Remediation 3 v3.
 
 ## License
 
-Business Source License 1.1. Converts to Apache License 2.0 on the
-Change Date. See LICENSE.txt for parameters (to be added in a follow-up
-commit per SPEC_DECISIONS.md D23).
+Proprietary commercial license — see [`LICENSE`](LICENSE). Source-available
+to paying customers under NDA; redistribution prohibited; no auto-conversion
+to open source. The earlier BUSL 1.1 plan was reverted in 09.03 per
+[`STRATEGY_DECISIONS.md`](https://github.com/aryamind-tech/onde/blob/main/docs/STRATEGY_DECISIONS.md)
+§S6.
 
 ## Standalone operation
 
@@ -51,6 +49,6 @@ Per spec v2.3 §"Onde Modular Architecture":
 
 - onde-protocol (Apache 2.0) — protocol/event engine, dependency
 - onde-verify (Apache 2.0) — verification primitives, dependency
-- **onde-contracts (this repo, BUSL)** — verifiable execution
-- onde-store (BUSL) — common deployment companion for event storage;
+- **onde-contracts (this repo, proprietary commercial)** — verifiable execution
+- onde-store (proprietary commercial) — common deployment companion for event storage;
   not required at runtime
